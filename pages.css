@@ -1,0 +1,1 @@
+/* Componentes editoriais e páginas internas. */ .page-hero{isolation:isolate}.page-hero:after{content:"";position:absolute;right:-10%;top:10%;width:520px;height:520px;border:1px solid #1677ff12;border-radius:50%;z-index:-1;box-shadow:0 0 0 55px #1677ff08,0 0 0 110px #1677ff05}

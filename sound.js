@@ -1,0 +1,1 @@
+// Os efeitos sonoros são sintetizados em script.js somente após interação explícita do visitante.

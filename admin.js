@@ -1,0 +1,1 @@
+// O painel requer autenticação real no backend; consulte README.md. Não há autenticação simulada no cliente.
